@@ -1,0 +1,60 @@
+/* 베스트 상품 card grid: 휴대폰 2열 → 넓은 화면 3열 */
+.product-section {
+  padding: 56px 0;
+}
+
+.product-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.product-section-title {
+  margin: 0 0 24px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-card {
+  overflow: hidden;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.product-name {
+  margin: 12px 14px 4px;
+  font-size: 15px;
+}
+
+.product-price {
+  margin: 0 14px 14px;
+  font-size: 17px;
+  font-weight: 800;
+  color: #2f9e6e;
+}
+
+/* 넓은 화면: 3열 */
+@media (min-width: 769px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}

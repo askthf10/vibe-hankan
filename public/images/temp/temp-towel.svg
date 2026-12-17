@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- 임시 그림: 극세사 수건 -->
+  <rect width="400" height="400" fill="#e4f3f9"/>
+  <g fill="none" stroke="#4fa3c7" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M200 105 c-35 50 -60 80 -60 110 a60 60 0 0 0 120 0 c0 -30 -25 -60 -60 -110 z"/>
+    <path d="M175 220 a25 25 0 0 0 25 25"/>
+  </g>
+  <text x="200" y="345" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#444">극세사 수건</text>
+</svg>
